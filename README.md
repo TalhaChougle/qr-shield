@@ -213,4 +213,4 @@ MIT — free to use, modify, and distribute.
 
 ## 👨‍💻 Author
 
-Built by **Danish** · Powered by Google Gemini AI
+Built by **Talha** · Powered by Google Gemini AI
